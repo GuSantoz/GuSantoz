@@ -1,8 +1,19 @@
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
 
 <p style="text-align: left;"> 
-  Olá, me chamo <strong>Gustavo Bomfim dos Santos</strong>. Sou Técnico de Audiovisual em transição para a área da <strong>Tecnologia</strong>. 
-  Atualmente estou cursando Análise e Desenvolvimento de Sistemas e busco uma nova oportunidade para me desenvolver profissionalmente.
+  ## 👋 Olá, me chamo **Gustavo Bomfim dos Santos**
+
+Atuo na área de **Tecnologia**, trabalhando com **suporte técnico**, apoio a times comerciais e **planejamento básico de infraestrutura**, além de contato direto com **sistemas de gerenciamento de mídia (MAM)**, acervo digital e ambientes corporativos.
+
+🎓 Atualmente curso **Análise e Desenvolvimento de Sistemas**, com foco em:
+- Desenvolvimento de software  
+- Automação de processos  
+- Integração de sistemas  
+
+💻 Este GitHub é utilizado para:
+- Estudos e aprendizado contínuo  
+- Projetos práticos  
+- Experimentação de tecnologias e boas práticas
 </p>
 
 <p style="text-align: left;">
