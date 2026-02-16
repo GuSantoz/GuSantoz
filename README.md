@@ -1,53 +1,20 @@
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" 
 min-width="400px" max-width="400px" width="400px" align="right" alt="Computador">
 
-# 👋 Gustavo Bomfim
+## 👋 Gustavo Bomfim
 
-🎯 **Analista de Suporte | Automação | Integração de Sistemas**
-
-Atuo com sustentação de ambientes, troubleshooting de aplicações e apoio técnico ao time comercial, contribuindo com análise técnica, organização de fluxos e planejamento básico de infraestrutura.
-
-Tenho foco em automação de processos, integração via APIs e melhoria contínua de rotinas operacionais.
+Sou Analista de Suporte com foco em sustentação de ambientes, resolução de incidentes e apoio técnico ao time comercial. Tenho experiência com automação de processos em Python, integração e consumo de APIs REST, consultas e manipulação de bancos de dados SQL, além de trabalhar com Git, Linux e Windows Server. Busco evoluir constantemente em arquitetura de sistemas, automação e desenvolvimento backend, construindo soluções simples e eficientes.
 
 ---
 
-## 🚀 O que eu faço
+### 🚀 Tecnologias
 
-- 🔎 Diagnóstico e resolução de incidentes
-- ⚙️ Automação de tarefas com Python
-- 🔗 Integração e consumo de APIs REST
-- 🗄️ Manipulação e consulta a bancos de dados SQL
-- 🧩 Organização de fluxos e documentação técnica
-
----
-
-## 🛠️ Stack Tecnológica
-
-### 💻 Linguagens
-Python • JavaScript • HTML • CSS
-
-### 🗄️ Banco de Dados
-MySQL
-
-### ⚙️ Ferramentas & Conceitos
-Git • Linux • Windows Server • APIs REST • Versionamento • Modelagem básica de dados
-
----
-
-## 📫 Contato
-
-<a href="mailto:gustavobomfimdossantos@gmail.com">
-  <img src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/gustavo-bomfim-dos-santos-315a7913b/">
-  <img src="https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://wa.me/5511997605202">
-  <img src="https://img.shields.io/badge/-WhatsApp-25d366?style=flat-square&logo=whatsapp&logoColor=white"/>
-</a>
-
----
-
-💡 Sempre evoluindo tecnicamente e construindo soluções que simplificam processos.
+<p>
+  <img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="Python"/>
+  <img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="JavaScript"/>
+  <img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" alt="HTML5"/>
+  <img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" alt="CSS"/>
+  <img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" alt="MySQL"/>
+  <img height="35" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" alt="Git"/>
+  <img height="35" src="https://raw.githubusercontent.com/github/explore/main/topics/linux/linux.png" alt="Linux"/>
+</p>
