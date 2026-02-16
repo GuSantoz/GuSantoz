@@ -1,34 +1,25 @@
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
 
 <p style="text-align: left;"> 
-  <p>Olá, me chamo <strong>Gustavo Bomfim dos Santos</strong>.</p>
+ ## 👋 Olá, eu sou Gustavo Bomfim
 
-<p>
-Atuo na área de <strong>Tecnologia</strong>, trabalhando com <strong>suporte técnico</strong>, 
-apoio a times comerciais e <strong>planejamento básico de infraestrutura</strong>, 
-além de contato direto com <strong>sistemas de gerenciamento de mídia (MAM)</strong>, 
-acervo digital e ambientes corporativos.
-</p>
+💼 Atualmente atuo como **Analista de Suporte**, com foco em sustentação de ambientes, apoio técnico ao time comercial e planejamento básico de infraestrutura.
 
-<p>
-Atualmente curso <strong>Análise e Desenvolvimento de Sistemas</strong>, com foco em:
-</p>
+🚀 Tenho experiência com:
+- Suporte técnico e troubleshooting de aplicações
+- Automação de processos com **Python**
+- Integração de sistemas e consumo de **APIs**
+- Banco de dados SQL
+- Modelagem e organização de fluxos técnicos
 
-<ul>
-  <li>Desenvolvimento de software</li>
-  <li>Automação de processos</li>
-  <li>Integração de sistemas</li>
-</ul>
+🛠️ Tecnologias e ferramentas:
+`Python` | `SQL` | `APIs REST` | `Git` | `Linux` | `Windows Server`
 
-<p>
-Este GitHub é utilizado para:
-</p>
+🎯 Interesses:
+Arquitetura de sistemas, automação, integrações e desenvolvimento backend.
 
-<ul>
-  <li>Estudos e aprendizado contínuo</li>
-  <li>Projetos práticos</li>
-  <li>Experimentação de tecnologias e boas práticas</li>
-</ul>
+📚 Sempre buscando evoluir tecnicamente e construir soluções eficientes.
+
 <p style="text-align: left;">
   🦄 Linguagens: Python, HTML, CSS e JavaScript 
 </p>
