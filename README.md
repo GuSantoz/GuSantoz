@@ -1,20 +1,20 @@
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" min-width="400px" max-width="400px" width="400px" align="right" alt="Computador">
 
-# 👋 Olá, eu sou o Gustavo Bomfim!
+# 👋 Olá, me chamo Gustavo
 
 **Desenvolvedor de Soluções com IA | Backend Python & APIs REST | Cloud AWS**  
 📍 São Paulo, SP | 🎓 Graduando em Análise e Desenvolvimento de Sistemas (Dez/2026)
 
 ---
 
-### 🚀 Sobre Mim
+### Sobre Mim
 Atuo no desenvolvimento e integração de soluções baseadas em **Inteligência Artificial** aplicadas a sistemas corporativos reais. Minha trajetória une base técnica em **Mecatrônica Industrial**, experiência prévia em **gestão comercial e liderança** e foco atual em **arquitetura de software, IA e computação em nuvem**.
 
 Acredito na construção de soluções simples, escaláveis e que entreguem valor real a negócios.
 
 ---
 
-### 🧠 Principais Projetos & Arquiteturas (IA + Cloud)
+###  Principais Projetos & Arquiteturas (IA + Cloud)
 
 * **🔍 Busca Semântica e Identificação Facial em Mídia (Visão Computacional + Banco Vetorial)**
   * *Arquitetura:* Pipeline de extração de embeddings faciais em fotos e vídeos integrado a **Banco de Dados Vetorial** e **LLMs**, exposto via **API REST (FastAPI)** para consumo em tempo real.
