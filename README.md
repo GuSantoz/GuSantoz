@@ -3,7 +3,7 @@
 # 👋 Oi, eu me chamo Gustavo
 
 **Desenvolvedor de Soluções com IA | Backend Python & APIs REST | Cloud AWS**  
-📍 São Paulo, SP | 🎓 Graduando em Análise e Desenvolvimento de Sistemas (Dez/2026)
+📍 São Paulo, SP | 🎓 Graduando em Análise e Desenvolvimento de Sistemas
 
 ---
 
@@ -16,7 +16,7 @@ Acredito na construção de soluções simples, escaláveis e que entreguem valo
 
 ###  Principais Projetos & Arquiteturas (IA + Cloud)
 
-* **🔍 Busca Semântica e Identificação Facial em Mídia (Visão Computacional + Banco Vetorial)**
+* **🔍 Reconhecimento Facial e Busca Semântica em Acervo de Mídias (Visão Computacional + Banco Vetorial)**
   * *Arquitetura:* Pipeline de extração de embeddings faciais em fotos e vídeos integrado a **Banco de Dados Vetorial** e **LLMs**, exposto via **API REST (FastAPI)** para consumo em tempo real.
   * *Impacto:* Indexação inteligente e recuperação rápida de ativos visuais.
 
