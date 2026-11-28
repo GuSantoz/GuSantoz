@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" min-width="400px" max-width="400px" width="400px" align="right" alt="Computador">
 
-# 👋 Olá, me chamo Gustavo
+# 👋 Oi, eu me chamo Gustavo
 
 **Desenvolvedor de Soluções com IA | Backend Python & APIs REST | Cloud AWS**  
 📍 São Paulo, SP | 🎓 Graduando em Análise e Desenvolvimento de Sistemas (Dez/2026)
